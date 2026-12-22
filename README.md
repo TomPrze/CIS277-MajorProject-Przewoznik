@@ -72,12 +72,12 @@ g++ -std=c++23 -Wall -Wextra -pedantic -I.  TaskHeap.cpp TaskHashTable.cpp tests
 On Windows PowerShell:
 
 ```
-./TaskManager
+.\TaskManager.exe
 ```
 
 For the test code:
 ```
-./StudentTests
+.\StudentTests.exe
 ```
 
 The application will display a menu where users can add, display, search, complete, and delete tasks.
